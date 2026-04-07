@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Restaurant</title>
+</head>
+<body class="bg-gradient-to-br from-zinc-900 via-zinc-950 to-zinc-900 text-zinc-100 font-sans tracking-wide">
+    <header>
+        <nav class="bg-gradient-to-br from-zinc-800/97 via-zinc-900/97 to-zinc-800/95 p-4 fixed top-0 left-0 right-0 z-10   tracking-wide border-b border-2 border-zinc-700/50">
+            <ul>
+                <li class="flex gap-6 justify-around items-center text-zinc-100 ">
+                    <button id="home-btn" class="font-bold text-2xl font-serif uppercase">the gourmand</button>
+                    <button id="menu-btn" class="uppercase hover:text-yellow-400 transition-transform duration-200" >Menu</button>
+                    <button id="about-btn" class="uppercase  hover:text-yellow-400 transition-transform duration-200">About</button>
+      
+
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <div id="content" class="pt-12 min-h-screen ">
+        <!-- content will be injected here -->
+
+       
+
+    </div>
+
+
+    <div class="w-9/12 mx-auto py-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+
+            <div id="getting-here" class="mb-10 lg:mb-4"> 
+                    <h2 class="text-xs font-semibold uppercase  text-yellow-400 mb-4 ">Getting Here</h2>
+                    <p class="text-sm text-zinc-100 uppercase mb-2">
+                        123 Trafalgar Square
+                    <p class="text-sm text-zinc-100 uppercase">WC2N 5DS</p>
+            </div>
+           
+               
+            
+            <div id="opening-hours" class="mb-10 lg:mb-4">
+                <h2 class="text-xs font-semibold uppercase  text-yellow-400 mb-4 ">Opening Hours</h2>
+                    
+                    <div class="text-sm text-zinc-100 uppercase">
+                        <p class="mb-4 text-zinc-100">Mon-Sat: <span class="text-zinc-100">8am - 1am</span> </p>
+                        <p class="text-zinc-100">Sun:  8am - 12am</p>
+                    </div>
+            </div>
+
+
+            <div id="contact" class="mb-10 lg:mb-4">
+                <h2 class="text-xs font-semibold uppercase  text-yellow-400 mb-4">Contact Us</h2>
+                <div class="text-sm text-zinc-100 ">
+                    <p class="mb-4 text-zinc-100 uppercase">Telephone : 0333 543 9854</span> </p>
+                    <p class="text-zinc-100 uppercase">Email : 
+                        <span class="lowercase" >info@thegourmand.com</span>
+                    </p>
+                </div>
+
+        
+            </div>
+
+        </div>
+
+        <footer class="w-full bg-zinc-900  p-4  text-sm text-zinc-200 mt-20 text-center">
+                &copy; 2026 The Gourmand. All rights reserved.
+        </footer>
+    </div>
+    
+</body>
+</html>
